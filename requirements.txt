@@ -1,0 +1,9 @@
+numpy==2.3.5
+matplotlib==3.11.2
+aeon==1.6.0
+scikit-learn==1.9.1
+numba==0.63.1
+joblib==1.6.0
+pandas==3.0.6
+scipy==1.17.1
+torch==2.11.0

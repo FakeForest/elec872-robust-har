@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.pt
+*.joblib
+*.npz
+/data/
+/results/
+/tmp/
+/report/
+/report_v3/
+/output/
+.DS_Store
